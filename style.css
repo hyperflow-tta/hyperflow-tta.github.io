@@ -6,3 +6,5 @@
 .concept-teaser>figure{max-width:760px;margin-inline:auto}.concept-teaser .research-question{margin-bottom:23px}.method-figure{margin:26px 0 27px}.method-figure figcaption{font-size:14px}.concept-dialog{max-width:900px;max-height:94vh}.concept-dialog .dialog-scroll{max-height:calc(94vh - 60px)}.concept-dialog .dialog-scroll img{min-width:600px}
 
 .equation img{display:block;width:min(420px,100%);height:auto;margin:auto}.benchmark-charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 28px}.benchmark-charts img{display:block;width:100%;height:auto}.benchmark-charts figure:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 28px)/2);justify-self:center}@media(max-width:650px){.benchmark-charts{grid-template-columns:1fr;gap:22px}.benchmark-charts figure:last-child:nth-child(odd){grid-column:auto;width:100%}}
+
+.paper-links .arxiv-logo{display:block;width:58px;height:26px;object-fit:contain}

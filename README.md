@@ -19,4 +19,6 @@ The separate Cross-Domain Few-Shot Classification benchmark section has been rem
 
 The Poster button links to the supplied `HyperFlow_NeurIPS2026_Poster_v2.pdf`, unchanged. The integral equation uses the LaTeX source of workflow panel 4. Intermediate FLOPs-budget accuracies are digitized to approximately 0.1 percentage point; endpoints and costs follow the paper tables.
 
-The Paper button links to https://arxiv.org/abs/2504.15323. The adjacent PDF button serves the supplied `arXiv_NeurIPS2026.pdf` unchanged.
+The arXiv button links to https://arxiv.org/abs/2504.15323. The adjacent PDF button serves the supplied `arXiv_NeurIPS2026.pdf` unchanged.
+
+The arXiv button uses the official dark-background SVG wordmark from https://arxiv.org/static/base/1.0.1/images/arxiv-logo-primary-light.svg.
