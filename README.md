@@ -18,3 +18,5 @@ Preview with `python3 -m http.server 8766` from the repository root.
 The separate Cross-Domain Few-Shot Classification benchmark section has been removed. Accuracy–compute, memory, ODE ablation, and backbone/PEFT results remain.
 
 The Poster button links to the supplied `HyperFlow_NeurIPS2026_Poster_v2.pdf`, unchanged. The integral equation uses the LaTeX source of workflow panel 4. Intermediate FLOPs-budget accuracies are digitized to approximately 0.1 percentage point; endpoints and costs follow the paper tables.
+
+The Paper button links to https://arxiv.org/abs/2504.15323. The adjacent PDF button serves the supplied `arXiv_NeurIPS2026.pdf` unchanged.
