@@ -1,0 +1,224 @@
+{
+  "source": "HyperFlow_NeurIPS2026.pdf, Tables 2,3,4,5,8,10,18,19 and Figure 3",
+  "performance": [
+    {
+      "name": "DT",
+      "x": [
+        1.03473
+      ],
+      "y": [
+        59.32
+      ],
+      "color": "#687C8C",
+      "symbol": "triangle"
+    },
+    {
+      "name": "Ours",
+      "x": [
+        1.06831
+      ],
+      "y": [
+        65.57
+      ],
+      "color": "#255BCC",
+      "symbol": "star"
+    },
+    {
+      "name": "Head-Tuning",
+      "x": [
+        2.02965,
+        3.02458,
+        6.00937,
+        10.98401,
+        20.93329,
+        50.78114
+      ],
+      "y": [
+        59.5,
+        59.7,
+        60.0,
+        60.3,
+        62.0,
+        63.05
+      ],
+      "color": "#CB6328",
+      "symbol": "square"
+    },
+    {
+      "name": "Full-Tuning",
+      "x": [
+        3.02458,
+        5.01444,
+        10.98401,
+        20.93329,
+        40.83185,
+        100.52755
+      ],
+      "y": [
+        60.5,
+        63.0,
+        64.6,
+        65.2,
+        65.2,
+        66.23
+      ],
+      "color": "#AD8126",
+      "symbol": "circle"
+    },
+    {
+      "name": "Bias-Tuning",
+      "x": [
+        3.02458,
+        5.01444,
+        10.98401,
+        20.93329,
+        40.83185,
+        100.52755
+      ],
+      "y": [
+        60.4,
+        61.7,
+        63.1,
+        64.0,
+        64.7,
+        65.37
+      ],
+      "color": "#35763C",
+      "symbol": "diamond"
+    },
+    {
+      "name": "LoRA-Tuning",
+      "x": [
+        3.0712,
+        5.09173,
+        11.15331,
+        21.25595,
+        41.46122,
+        102.07704
+      ],
+      "y": [
+        60.5,
+        61.3,
+        63.7,
+        65.1,
+        65.5,
+        65.95
+      ],
+      "color": "#7946A1",
+      "symbol": "triangle"
+    }
+  ],
+  "memory": {
+    "categories": [
+      "DT",
+      "Ours",
+      "Bias",
+      "LoRA",
+      "Full"
+    ],
+    "values": [
+      1.76511,
+      3.12552,
+      27.3077,
+      39.38578,
+      49.15663
+    ],
+    "colors": [
+      "#687C8C",
+      "#255BCC",
+      "#35763C",
+      "#7946A1",
+      "#AD8126"
+    ]
+  },
+  "objectives": {
+    "categories": [
+      "HyperNet",
+      "Linear",
+      "Piecewise",
+      "Discrete",
+      "Cubic"
+    ],
+    "colors": [
+      "#BAC7D0",
+      "#BAAAA2",
+      "#D4C29B",
+      "#D6A789",
+      "#77A3B8"
+    ],
+    "ood": [
+      59.51,
+      59.12,
+      61.59,
+      61.47,
+      63.11
+    ],
+    "cdfsl": [
+      59.7,
+      61.07,
+      62.62,
+      62.19,
+      62.82
+    ]
+  },
+  "backbone": {
+    "categories": [
+      [
+        "ViT-S",
+        "Bias"
+      ],
+      [
+        "ViT-S",
+        "LoRA"
+      ],
+      [
+        "ViT-L",
+        "Bias"
+      ],
+      [
+        "ResNet-18",
+        "TSA"
+      ],
+      [
+        "ConvNeXt-S",
+        "Bias"
+      ]
+    ],
+    "series": [
+      {
+        "name": "Direct transfer",
+        "values": [
+          56.53,
+          56.53,
+          59.32,
+          58.62,
+          57.08
+        ],
+        "color": "#687C8C"
+      },
+      {
+        "name": "Ours (HyperFlow-C)",
+        "values": [
+          62.82,
+          63.2,
+          65.57,
+          59.22,
+          60.08
+        ],
+        "color": "#255BCC"
+      },
+      {
+        "name": "Gradient-Based Fine-Tuning",
+        "values": [
+          62.89,
+          64.25,
+          65.37,
+          60.15,
+          62.41
+        ],
+        "color": "#AD8126"
+      }
+    ]
+  },
+  "precision_note": "Intermediate budget accuracies are digitized from Figure 3 to approximately 0.1 percentage point. Final endpoints and cost values use the paper tables. SVG charts preserve those data, not new experiments."
+}

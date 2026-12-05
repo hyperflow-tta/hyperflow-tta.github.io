@@ -1,0 +1,10 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\begin{document}
+\pdfhorigin=0pt\pdfvorigin=0pt
+\setbox0=\hbox{$\displaystyle \theta_t=\int_0^t h_\phi(\theta_s,s\mid\mathcal{S}_{\mathcal{T}})\,ds$}
+\pdfpagewidth=\dimexpr\wd0+1pt\relax
+\pdfpageheight=\dimexpr\ht0+\dp0+1pt\relax
+\shipout\vbox{\kern.5pt\hbox{\kern.5pt\box0\kern.5pt}\kern.5pt}
+\end{document}
